@@ -4,6 +4,8 @@
 
 The GUI is built with **CustomTkinter**. Data handling uses **pandas**, visualizations use **Matplotlib** and **Seaborn**, and machine-learning workflows use **scikit-learn**.
 
+![ML ToolKit](screenshots/img1.png)
+
 ## Features
 
 ### Dataset import and inspection
@@ -11,6 +13,8 @@ The GUI is built with **CustomTkinter**. Data handling uses **pandas**, visualiz
 - Preview dataset rows and inspect columns and data types.
 - Create a sample Excel template.
 - Select the target column and indicate whether the task is classification or regression.
+
+![Dataset import and inspection Window](screenshots/img2.png)
 
 ### Data preparation
 - Delete selected columns.
@@ -22,11 +26,15 @@ The GUI is built with **CustomTkinter**. Data handling uses **pandas**, visualiz
 - Reset the working dataset to the imported version.
 - Export the current dataset as CSV, Excel, or tab-delimited text.
 
+![Data preparation](screenshots/img4.png)
+
 ### Visualization
 - Generate an overview based on the configured target and task type.
 - For classification, inspect class distributions and available numeric-feature relationships.
 - For regression, inspect the target distribution, feature relationships, and correlations where applicable.
 - Generate model-specific plots, including confusion matrices or actual-versus-predicted and residual plots, plus learning curves where the data permits.
+
+![Visualization](screenshots/img3.png)
 
 ### Machine learning
 - Train a group of classification or regression estimators and compare their results.
@@ -37,6 +45,8 @@ The GUI is built with **CustomTkinter**. Data handling uses **pandas**, visualiz
 - Export a PDF report with model metrics and available plots.
 
 The app's ML preprocessing pipeline imputes missing feature values, scales numeric features, and one-hot encodes categorical features. The exact supported models and behavior are defined in `ML ToolKit/services/ml_service.py`.
+
+![Machine learning](screenshots/img6.png)
 
 ## Requirements
 
